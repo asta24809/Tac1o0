@@ -84,8 +84,10 @@ body.cursor-grabbing,body.cursor-grabbing *{cursor:url('ui/cursor-grab-64.png') 
 .mood-cursor-proxy{position:fixed;z-index:2147483647;left:0;top:0;width:64px;height:64px;visibility:hidden;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .mood-cursor-proxy.is-visible{visibility:visible}
 
-/* Keep the hero tagline in the same two-line layout at every viewport width. */
+/* Match the hero tagline to the mood instructions, scaling down only when its column is narrow. */
 .hero-left{container-type:inline-size;min-width:0}
-.hero-left p{display:block;width:100%;margin:35px 0;padding:10px 23px 12px;font-size:clamp(9px,4.7cqi,40px);line-height:1.2;white-space:nowrap}
-.hero-left p span{display:inline-block;margin-left:clamp(10px,2.5cqi,25px);white-space:nowrap}
-@supports not (font-size:1cqi){.hero-left p{font-size:clamp(9px,2.35vw,40px)}.hero-left p span{margin-left:clamp(10px,1.5vw,25px)}}
+.hero-left p{display:block;width:max-content;max-width:100%;margin:35px 0;padding:.28em .7em .32em;font-size:clamp(9px,4.3cqi,32.8px);line-height:1.2;white-space:nowrap}
+.hero-left p span{display:inline-block;margin-left:clamp(.5em,2.5cqi,.75em);white-space:nowrap}
+.hero-left p:before,.hero-left p:after{width:.65em;height:.65em;border-width:.09em}
+@supports not (font-size:1cqi){.hero-left p{font-size:clamp(9px,2.15vw,32.8px)}.hero-left p span{margin-left:clamp(.5em,1.5vw,.75em)}}
+@media(max-width:560px){.hero-left p{font-size:clamp(9px,4.3cqi,30px)}}
