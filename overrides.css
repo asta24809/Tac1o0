@@ -83,9 +83,3 @@ body.cursor-grabbing,body.cursor-grabbing *{cursor:url('ui/cursor-grab-64.png') 
 .slider-control.custom-hand-cursor input::-webkit-slider-thumb,.slider-control.custom-hand-cursor input::-moz-range-thumb{cursor:none!important}
 .mood-cursor-proxy{position:fixed;z-index:2147483647;left:0;top:0;width:64px;height:64px;visibility:hidden;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .mood-cursor-proxy.is-visible{visibility:visible}
-
-/* Keep the hero tagline in the same two-line layout at every viewport width. */
-.hero-left{container-type:inline-size;min-width:0}
-.hero-left p{display:block;width:100%;margin:35px 0;padding:10px 23px 12px;font-size:clamp(9px,4.7cqi,40px);line-height:1.2;white-space:nowrap}
-.hero-left p span{display:inline-block;margin-left:clamp(10px,2.5cqi,25px);white-space:nowrap}
-@supports not (font-size:1cqi){.hero-left p{font-size:clamp(9px,2.35vw,40px)}.hero-left p span{margin-left:clamp(10px,1.5vw,25px)}}
