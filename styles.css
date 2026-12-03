@@ -19,7 +19,6 @@ main{position:relative;padding:0;background:var(--cream)}
 .hero-panel{min-height:800px;padding:75px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;border-radius:0}
 .hero-logo-wrap{position:relative;width:100%;max-width:760px}
 .hero-logo{display:block;width:100%;max-width:760px}
-.hero-chef-hat{position:absolute;z-index:3;left:-3.5%;top:-32%;width:22%;height:auto;transform:rotate(-8deg);filter:drop-shadow(5px 7px 0 rgba(79,32,27,.14));pointer-events:none}
 .hero-brush{display:block;width:94%;height:54px;object-fit:fill;margin-top:-15px}
 .hero-left p{position:relative;display:table;margin:35px 4%;padding:10px 23px 12px;font-size:40px;line-height:1.2}
 .hero-left p span{margin-left:25px}
@@ -62,7 +61,6 @@ main{position:relative;padding:0;background:var(--cream)}
  .page-shell{top:84px;padding-top:20px}
  .hero-panel{grid-template-columns:1fr;min-height:0;padding-top:85px;padding-bottom:65px}
  .hero-card{max-width:650px;margin:40px auto}
- .hero-chef-hat{top:-24%;width:24%}
  .mood-copy{display:block}
  .mood-copy p{text-align:left;margin:32px 0 0}
  .collection-box{padding:48px 32px;border-width:8px}
