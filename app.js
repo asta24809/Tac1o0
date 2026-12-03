@@ -191,7 +191,7 @@ function initMoodSliderCursor(){
   if(!area)return
   const cursor=document.createElement('img')
   cursor.className='mood-cursor-proxy'
-  cursor.src='assets/ui/cursor-point-64.png'
+  cursor.src='ui/cursor-point-64.png'
   cursor.alt=''
   cursor.setAttribute('aria-hidden','true')
   document.body.append(cursor)

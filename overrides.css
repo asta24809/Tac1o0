@@ -1,5 +1,5 @@
-html,body,body *{cursor:url('assets/ui/cursor-point-64.png') 10 5,auto}
-body.cursor-grabbing,body.cursor-grabbing *{cursor:url('assets/ui/cursor-grab-64.png') 31 20,grabbing}
+html,body,body *{cursor:url('ui/cursor-point-64.png') 10 5,auto}
+body.cursor-grabbing,body.cursor-grabbing *{cursor:url('ui/cursor-grab-64.png') 31 20,grabbing}
 
 .taco-card{gap:0;transition:filter .2s ease;user-select:none;-webkit-user-select:none}
 .taco-card:hover{filter:drop-shadow(0 4px 3px rgba(79,32,27,.12))}
@@ -73,7 +73,7 @@ body.cursor-grabbing,body.cursor-grabbing *{cursor:url('assets/ui/cursor-grab-64
 .mood-panel{border-radius:0!important}
 
 /* Preserve the custom pointing-hand cursor over the mood slider track and thumb. */
-.mood-slider-row input,.mood-slider-row input:active,.mood-slider-row input::-webkit-slider-thumb,.mood-slider-row input::-moz-range-thumb{cursor:url('assets/ui/cursor-point-64.png') 10 5,pointer!important}
+.mood-slider-row input,.mood-slider-row input:active,.mood-slider-row input::-webkit-slider-thumb,.mood-slider-row input::-moz-range-thumb{cursor:url('ui/cursor-point-64.png') 10 5,pointer!important}
 
 /* Taco shell and front filling are fixed layers; hit testing passes through to draggable pieces beneath. */
 .cover-part[data-draggable="false"]{pointer-events:none}
